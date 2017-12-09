@@ -7,3 +7,7 @@ Describes basic concepts of **MVC design pattern**, creating web applications wi
 * [Section 12. Spring MVC - Creating Controllers and Views](https://github.com/YmraNaissur/SpringMVCMaster/tree/master/SpringMVCMaster/WebContent/WEB-INF/view/section12)
 
 Describes how to create **controllers** and **views**, read HTML form data and add it to the **model**. As a bonus, you will know how to add static resources (css, images, JavaScript etc.) to your application and how to deploy the application as a WAR file in **Tomcat**.
+
+* [Section 13. Spring MVC - Request Params and Request Mappings](https://github.com/YmraNaissur/SpringMVCMaster/tree/master/SpringMVCMaster/WebContent/WEB-INF/view/section13)
+
+Describes how to use **@RequestParam** annotation instead of **HttpServletRequest** as a parameter of controller method. Also this section shows how to use **controller** level mappings to resolve some kinds of namespace conflicts.
