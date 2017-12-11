@@ -11,3 +11,7 @@ Describes how to create **controllers** and **views**, read HTML form data and a
 * [Section 13. Spring MVC - Request Params and Request Mappings](https://github.com/YmraNaissur/SpringMVCMaster/tree/master/SpringMVCMaster/WebContent/WEB-INF/view/section13)
 
 Describes how to use **@RequestParam** annotation instead of **HttpServletRequest** as a parameter of controller method. Also this section shows how to use **controller** level mappings to resolve some kinds of namespace conflicts.
+
+* [Section 14. Spring MVC - Form Tags and Data Binding](https://github.com/YmraNaissur/SpringMVCMaster/tree/master/SpringMVCMaster/WebContent/WEB-INF/view/section14)
+
+Describes how to **bind** the data to the **model** using **Spring MVC form tags**. **&lt;form:input&gt;**, **&lt;form:select&gt;**, **&lt;form:radiobutton&gt;** and **&lt;form:checkbox&gt;** tags are covered in this section.
